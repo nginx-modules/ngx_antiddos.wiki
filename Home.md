@@ -46,3 +46,5 @@ Normal client uses local cache, so some responses should be responsed with HTTP 
 ## Examples
 
 ANDDOS captured stats data http://cl.ly/2e1Z313T1c3r1P2m0V1l
+
+![anddos_stats_2](https://cloud.githubusercontent.com/assets/3759759/16544814/51922c14-411c-11e6-8a5b-f214666a112a.png)
